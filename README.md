@@ -1,0 +1,2 @@
+# renzhaigames
+privacy-policy
